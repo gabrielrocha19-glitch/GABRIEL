@@ -1,1 +1,259 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cristiano Ronaldo | O Robozão</title>
+    <style>
+        /* Reset de estilos básicos */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
 
+        body {
+            background-color: #121212;
+            color: #ffffff;
+            line-height: 1.6;
+        }
+
+        /* Cabeçalho / Menu */
+        header {
+            background-color: #000000;
+            padding: 20px;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            border-bottom: 2px solid #d4af37;
+        }
+
+        .nav-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-size: 24px;
+            font-weight: bold;
+            color: #d4af37;
+            text-decoration: none;
+        }
+
+        .nav-links {
+            list-style: none;
+            display: flex;
+            gap: 20px;
+        }
+
+        .nav-links a {
+            color: #ffffff;
+            text-decoration: none;
+            font-weight: 500;
+            transition: color 0.3s;
+        }
+
+        .nav-links a:hover {
+            color: #d4af37;
+        }
+
+        /* Hero Section (Banner Principal) */
+        .hero {
+            background: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)), url('https://images.unsplash.com/photo-1508098682722-e99c43a406b2?q=80&w=1470&auto=format&fit=crop') no-repeat center center/cover;
+            height: 60vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 20px;
+        }
+
+        .hero-content h1 {
+            font-size: 3rem;
+            color: #ffffff;
+            margin-bottom: 10px;
+        }
+
+        .hero-content p {
+            font-size: 1.5rem;
+            color: #d4af37;
+            font-weight: bold;
+        }
+
+        /* Seções de Conteúdo */
+        .container {
+            max-width: 1200px;
+            margin: 40px auto;
+            padding: 0 20px;
+        }
+
+        section {
+            margin-bottom: 60px;
+        }
+
+        h2 {
+            font-size: 2rem;
+            border-left: 5px solid #d4af37;
+            padding-left: 10px;
+            margin-bottom: 20px;
+            color: #ffffff;
+        }
+
+        /* Grid de Conquistas */
+        .stats-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+        }
+
+        .stat-card {
+            background-color: #1e1e1e;
+            padding: 30px;
+            text-align: center;
+            border-radius: 8px;
+            border: 1px solid #333;
+            transition: transform 0.3s;
+        }
+
+        .stat-card:hover {
+            transform: translateY(-5px);
+            border-color: #d4af37;
+        }
+
+        .stat-number {
+            font-size: 2.5rem;
+            font-weight: bold;
+            color: #d4af37;
+            margin-bottom: 10px;
+        }
+
+        /* Galeria / Carreira */
+        .timeline {
+            background-color: #1e1e1e;
+            padding: 25px;
+            border-radius: 8px;
+        }
+
+        .timeline-item {
+            margin-bottom: 20px;
+            padding-bottom: 20px;
+            border-bottom: 1px solid #333;
+        }
+
+        .timeline-item:last-child {
+            margin-bottom: 0;
+            padding-bottom: 0;
+            border-bottom: none;
+        }
+
+        .year {
+            color: #d4af37;
+            font-weight: bold;
+            font-size: 1.2rem;
+        }
+
+        /* Rodapé */
+        footer {
+            background-color: #000000;
+            text-align: center;
+            padding: 20px;
+            margin-top: 40px;
+            color: #777;
+            border-top: 1px solid #333;
+        }
+
+        /* Responsividade */
+        @media (max-width: 768px) {
+            .hero-content h1 { font-size: 2.2rem; }
+            .hero-content p { font-size: 1.2rem; }
+            .nav-container { flex-direction: column; gap: 15px; }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="nav-container">
+            <a href="#" class="logo">CR7 LEGEND</a>
+            <ul class="nav-links">
+                <li><a href="#inicio">Início</a></li>
+                <li><a href="#conquistas">Conquistas</a></li>
+                <li><a href="#carreira">Carreira</a></li>
+            </ul>
+        </div>
+    </header>
+
+    <section id="inicio" class="hero">
+        <div class="hero-content">
+            <h1>Cristiano Ronaldo</h1>
+            <p>O Maior Artilheiro da História do Futebol</p>
+        </div>
+    </section>
+
+    <main class="container">
+
+        <section id="conquistas">
+            <h2>Estatísticas e Prêmios</h2>
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <div class="stat-number">5</div>
+                    <p>Bolas de Ouro (Ballon d'Or)</p>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number">5</div>
+                    <p>Champions League</p>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number">900+</div>
+                    <p>Gols na Carreira</p>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number">1</div>
+                    <p>Eurocopa (Portugal)</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="carreira">
+            <h2>A Trajetória do Rei</h2>
+            <div class="timeline">
+                <div class="timeline-item">
+                    <span class="year">2002 - 2003</span>
+                    <h3>Sporting CP</h3>
+                    <p>Onde tudo começou. O jovem garoto da Ilha da Madeira surge para o mundo com dribles desconcertantes.</p>
+                </div>
+                <div class="timeline-item">
+                    <span class="year">2003 - 2009 / 2021 - 2022</span>
+                    <h3>Manchester United</h3>
+                    <p>Sob o comando de Sir Alex Ferguson, transformou-se em um jogador completo, conquistando sua primeira Champions e Bola de Ouro.</p>
+                </div>
+                <div class="timeline-item">
+                    <span class="year">2009 - 2018</span>
+                    <h3>Real Madrid</h3>
+                    <p>O auge histórico. Média avassaladora de mais de um gol por jogo, quebrando todos os recordes possíveis e conquistando 4 Champions League.</p>
+                </div>
+                <div class="timeline-item">
+                    <span class="year">2018 - 2021</span>
+                    <h3>Juventus</h3>
+                    <p>Dominou o futebol italiano, conquistando títulos nacionais e mantendo sua dinastia de gols.</p>
+                </div>
+                <div class="timeline-item">
+                    <span class="year">2023 - Presente</span>
+                    <h3>Al-Nassr</h3>
+                    <p>Expandindo seu legado na Ásia e liderando o projeto de crescimento do futebol na Arábia Saudita.</p>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2026 CR7 Legend Fan Site. Feito para fãs do melhor do mundo. SIUUU!</p>
+    </footer>
+
+</body>
+</html>
